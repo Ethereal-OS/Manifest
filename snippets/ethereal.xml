@@ -31,7 +31,7 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="build/release" revision="b2a8f03eaf418261bf79d5e380a64fa854ee125c" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
+  <project path="build/release" revision="e1e2cc31029a9fbd2318ba928d3e8aee62d54b99" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
 
   <project path="art" revision="427dd8707b39fdb51f432be384266081d15ed8c2" upstream="refs/heads/A14" name="art" remote="ethereal" />
   <project path="bionic" revision="0370b1f3877f8892c2e67876ba1e9bbdbb331951" upstream="refs/heads/A14" name="bionic" remote="ethereal" />
@@ -68,25 +68,25 @@
   <project path="external/ntfs-3g" name="external_ntfs-3g" remote="ethereal" />
   <project path="external/mksh" name="external_mksh" remote="ethereal" />
   <project path="external/tinycompress" name="external_tinycompress" remote="ethereal" />
-  <project path="external/wpa_supplicant_8" revision="8e629081bd7d2410300047c4886d6c916d51c861" upstream="refs/heads/A14" name="external_wpa_supplicant_8" remote="ethereal" />
+  <project path="external/wpa_supplicant_8" revision="357c7c1f4f3135ed2c26e3accffe224025dcb5c8" upstream="refs/heads/A14" name="external_wpa_supplicant_8" remote="ethereal" />
   <project path="external/seedvault" name="external_seedvault" remote="ethereal" />
   <project path="external/skia" name="external_skia" remote="ethereal" />
   <project path="external/setupcompat" name="external_setupcompat" remote="ethereal" />
   <project path="external/tigervnc" name="external_tigervnc" groups="pdk" remote="ethereal" />
 
   <!-- Framework -->
-  <project path="frameworks/av" revision="6459cb005dd3e7bd6bd9424af791518a6dfad793" upstream="refs/heads/A14" name="frameworks_av" remote="ethereal" />
-  <project path="frameworks/base" revision="c800b3934fe96c98b103f47a92dd022b851f0ac0" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
+  <project path="frameworks/av" revision="a2839b5631f0ed7b95cada676e6a3346fa238576" upstream="refs/heads/A14" name="frameworks_av" remote="ethereal" />
+  <project path="frameworks/base" revision="2f3482caac279bab46030366c66663211a02206a" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
   <project path="frameworks/libs/modules-utils" name="frameworks_libs_modules-utils" remote="ethereal" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" remote="ethereal" />
-  <project path="frameworks/native" revision="0b2ac96ec1d1a21635be809d44cbecd7284b7084" upstream="refs/heads/A14" name="frameworks_native" remote="ethereal" />
+  <project path="frameworks/native" revision="305619ce264a78d7fb42e3ae21c7030c148f30cd" upstream="refs/heads/A14" name="frameworks_native" remote="ethereal" />
   <project path="frameworks/opt/calendar" name="frameworks_opt_calendar" remote="ethereal" />
   <project path="frameworks/opt/colorpicker" name="frameworks_opt_colorpicker" remote="ethereal" />
-  <project path="frameworks/opt/telephony" revision="c06e11408fb468441bcc52163eb3057b6e7682bb" upstream="refs/heads/A14" name="frameworks_opt_telephony" remote="ethereal" />
+  <project path="frameworks/opt/telephony" revision="f00b132a6dab563cf0b007230fb5a72a3584a32e" upstream="refs/heads/A14" name="frameworks_opt_telephony" remote="ethereal" />
   <project path="frameworks/opt/timezonepicker" name="frameworks_opt_timezonepicker" remote="ethereal" />
 
   <!-- Hardware -->
-  <project path="hardware/interfaces" revision="2052427c1d9e4e19fb15b1e0bed5cbd3fe185d34" upstream="refs/heads/A14" name="hardware_interfaces" remote="ethereal" />
+  <project path="hardware/interfaces" revision="4043d801a685fc003ff7e47ec0d30a6e1a343acc" upstream="refs/heads/A14" name="hardware_interfaces" remote="ethereal" />
   <project path="hardware/libhardware" name="hardware_libhardware" remote="ethereal" />
   <project path="hardware/lineage/compat" name="hardware_lineage_compat" remote="ethereal" />
   <project path="hardware/lineage/interfaces" name="hardware_ethereal_interfaces" remote="ethereal" />
@@ -136,7 +136,7 @@
   <!-- Packages -->
   <project path="packages/apps/Aperture" name="packages_apps_Aperture" remote="ethereal" />
   <project path="packages/apps/BtHelper" name="packages_apps_BtHelper" remote="ethereal" />
-  <project path="packages/apps/Contacts" name="packages_apps_Contacts" remote="ethereal" />
+  <project path="packages/apps/Contacts" revision="3fb33cef1d74fc365ac78d34ea83a0de2583e927" upstream="refs/heads/A14" name="packages_apps_Contacts" remote="ethereal" />
   <project path="packages/apps/Covers" name="packages_apps_Covers" remote="ethereal" />
   <project path="packages/apps/CertInstaller" revision="37ee539800c5beb50807672458ab9a1de79134e4" upstream="refs/heads/A14" name="packages_apps_CertInstaller" remote="ethereal" />
   <project path="packages/apps/DeskClock" name="packages_apps_DeskClock" remote="ethereal" />
@@ -150,13 +150,13 @@
   <project path="packages/apps/GameSpace" name="packages_apps_GameSpace" remote="ethereal" />
   <project path="packages/apps/Launcher3" revision="58969255b3aafcc4255f09d979399d2c57d9bbf7" upstream="refs/heads/A14" name="packages_apps_Launcher3" remote="ethereal" />
   <project path="packages/apps/Messaging" name="packages_apps_Messaging" remote="ethereal" />
-  <project path="packages/apps/Nfc" revision="3260d32222ee492f2c491649fb0a658c7e89f1b2" upstream="refs/heads/A14" name="packages_apps_Nfc" remote="ethereal" />
+  <project path="packages/apps/Nfc" revision="222d901697c347810bfc73c4ed96500ac1fdd461" upstream="refs/heads/A14" name="packages_apps_Nfc" remote="ethereal" />
   <project path="packages/apps/OmniStyle" name="packages_apps_OmniStyle" remote="ethereal" />
   <project path="packages/apps/ParanoidSense" name="packages_apps_ParanoidSense" remote="gitlab" />
   <project path="packages/apps/Etherealhub" name="packages_apps_Etherealhub" remote="ethereal" />
   <project path="packages/apps/FMRadio" name="packages_apps_FMRadio" remote="ethereal" />
   <project path="packages/apps/ParallelSpace" name="packages_apps_ParallelSpace" remote="ethereal" />
-  <project path="packages/apps/Settings" revision="3fb9030d2951bf1f02da55eb026d6e4c8808e995" upstream="refs/heads/A14" name="packages_apps_Settings" remote="ethereal" />
+  <project path="packages/apps/Settings" revision="2a00088247cecd0dc96b2acd76e6588e5e02c214" upstream="refs/heads/A14" name="packages_apps_Settings" remote="ethereal" />
   <project path="packages/apps/SettingsIntelligence" name="packages_apps_SettingsIntelligence" remote="ethereal" />
   <project path="packages/apps/SetupWizard" name="packages_apps_SetupWizard" remote="ethereal" />
   <project path="packages/apps/Stk" name="packages_apps_Stk" remote="ethereal" />
@@ -165,7 +165,7 @@
   <project path="packages/apps/Updater" name="packages_apps_Updater" remote="ethereal" />
   <project path="packages/apps/DesktopMode" name="packages_apps_DesktopMode" remote="ethereal" />
   <project path="packages/inputmethods/LatinIME" name="packages_inputmethods_LatinIME" remote="ethereal" />
-  <project path="packages/modules/Bluetooth" revision="ba5507077c8442ba04ca433bb66c2bdbf5022fb7" upstream="refs/heads/A14" name="packages_modules_Bluetooth" remote="ethereal" />
+  <project path="packages/modules/Bluetooth" revision="0711b747c3d0dc4f9fc233e64fda484b3e1ad464" upstream="refs/heads/A14" name="packages_modules_Bluetooth" remote="ethereal" />
   <project path="packages/modules/common" name="packages_modules_common" remote="ethereal" />
   <project path="packages/modules/ConfigInfrastructure" name="packages_modules_ConfigInfrastructure" remote="ethereal" />
   <project path="packages/modules/Connectivity" name="packages_modules_connectivity" remote="gitlab" />
@@ -177,14 +177,14 @@
   <project path="packages/modules/Permission" revision="840f64bb2076258e77776cea55f18933830a0101" upstream="refs/heads/A14" name="packages_modules_Permission" remote="ethereal" />
   <project path="packages/modules/RemoteKeyProvisioning" name="packages_modules_RemoteKeyProvisioning" remote="ethereal" />  
   <project path="packages/modules/Uwb" name="packages_modules_Uwb" remote="ethereal" />
-  <project path="packages/modules/Wifi" name="packages_modules_Wifi" remote="ethereal" />
+  <project path="packages/modules/Wifi" revision="a5ba1003e87883c2630b8ae5a7c8c1cc90aa4e02" upstream="refs/heads/A14" name="packages_modules_Wifi" remote="ethereal" />
   <project path="packages/modules/StatsD" name="packages_modules_StatsD" remote="ethereal" />
   <project path="packages/providers/ContactsProvider" revision="62efbfa15939580ef01c5e1ef535170fc3fced50" upstream="refs/heads/A14" name="packages_providers_ContactsProvider" remote="ethereal" />
   <project path="packages/providers/DownloadProvider" revision="35265477411e0bfcf48ab39398eb5b30bbc29f61" upstream="refs/heads/A14" name="packages_providers_DownloadProvider" remote="ethereal" />
   <project path="packages/providers/MediaProvider" revision="c43ec1416de9284a533cb3f015a14fc63899e006" upstream="refs/heads/A14" name="packages_providers_MediaProvider" remote="ethereal" />
-  <project path="packages/providers/TelephonyProvider" revision="725d13d3e9ddb08c12a0cef45933b1d6e8137224" upstream="refs/heads/A14" name="packages_providers_TelephonyProvider" remote="ethereal" />
+  <project path="packages/providers/TelephonyProvider" revision="3d42cf274c1366029fd3a4ae5ba8c329b7c8d7be" upstream="refs/heads/A14" name="packages_providers_TelephonyProvider" remote="ethereal" />
   <project path="packages/resources/devicesettings" name="packages_resources_devicesettings" remote="ethereal" />
-  <project path="packages/services/Mms" name="packages_services_Mms" remote="ethereal" />
+  <project path="packages/services/Mms" revision="93fe275f0de6cb438e6ca402a71d63af7a6fac17" upstream="refs/heads/A14" name="packages_services_Mms" remote="ethereal" />
   <project path="packages/services/Telecomm" revision="b9f06a6e395a353ab49782a4be4dc33c4f67af27" upstream="refs/heads/A14" name="packages_services_Telecomm" remote="ethereal" />
   <project path="packages/services/Telephony" revision="deafc45496ae45557712f28b150a1bd93fd8bc5a" upstream="refs/heads/A14" name="packages_services_Telephony" remote="ethereal" />
   <project path="packages/services/OmniJaws" name="packages_services_OmniJaws" remote="gitlab" />

@@ -45,7 +45,7 @@
   <project path="developers/build" name="platform/developers/build" groups="developers,pdk" />
   <project path="developers/demos" name="platform/developers/demos" groups="developers" />
   <project path="developers/samples/android" name="platform/developers/samples/android" groups="developers" />
-  <project path="development" revision="26d84835654fe8c88f91635c672cfaaab29c963b" upstream="refs/heads/lineage-21.0" name="LineageOS/android_development" remote="github" groups="developers,pdk-cw-fs,pdk-fs" />
+  <project path="development" revision="ef0f15939337da26170ca5e391badad741c8328c" upstream="refs/heads/lineage-21.0" name="LineageOS/android_development" remote="github" groups="developers,pdk-cw-fs,pdk-fs" />
   <project path="device/amlogic/yukawa" name="device/amlogic/yukawa" groups="device,yukawa,pdk" />
   <project path="device/amlogic/yukawa-kernel" name="device/amlogic/yukawa-kernel" groups="device,yukawa,pdk" clone-depth="1" />
   <project path="device/common" name="device/common" groups="pdk-cw-fs,pdk" />
@@ -126,7 +126,7 @@
   <project path="device/linaro/poplar" name="device/linaro/poplar" groups="device,poplar,pdk" />
   <project path="device/linaro/poplar-kernel" name="device/linaro/poplar-kernel" groups="device,poplar,pdk" clone-depth="1" />
   <project path="device/sample" name="device/sample" groups="pdk" />
-  <project path="external/aac" name="platform/external/aac" groups="pdk" />
+  <project path="external/aac" revision="0538fd6ac01c0e319b26f12f65d04916520b43fe" upstream="refs/heads/lineage-21.0" name="LineageOS/android_external_aac" remote="github" groups="pdk" />
   <project path="external/abseil-cpp" name="platform/external/abseil-cpp" groups="pdk" />
   <project path="external/AFLplusplus" name="platform/external/AFLplusplus" groups="pdk" />
   <project path="external/android-key-attestation" name="platform/external/android-key-attestation" groups="pdk" />
@@ -151,7 +151,7 @@
   <project path="external/autotest" name="platform/external/autotest" groups="pdk-fs" />
   <project path="external/android-nn-driver" name="platform/external/android-nn-driver" groups="pdk-lassen,pdk-gs-arm" />
   <project path="external/armnn" name="platform/external/armnn" groups="pdk-lassen,pdk-gs-arm" />
-  <project path="external/avb" name="platform/external/avb" groups="pdk" />
+  <project path="external/avb" revision="f18dc828607cce4bc2266f1b6c1369425f3fbcf9" upstream="refs/heads/lineage-21.0" name="LineageOS/android_external_avb" remote="github" groups="pdk" />
   <project path="external/bazelbuild-rules_android" name="platform/external/bazelbuild-rules_android" groups="pdk" />
   <project path="external/bazelbuild-rules_cc" name="platform/external/bazelbuild-rules_cc" groups="pdk" />
   <project path="external/bazelbuild-rules_java" name="platform/external/bazelbuild-rules_java" groups="pdk" />
@@ -360,7 +360,7 @@
   <project path="external/libpalmrejection" name="platform/external/libpalmrejection" groups="pdk" />
   <project path="external/libpcap" name="platform/external/libpcap" groups="pdk" />
   <project path="external/libphonenumber" name="platform/external/libphonenumber" groups="pdk" />
-  <project path="external/libpng" revision="e9c84033d5320df7692257a0084197e87ec7d81d" upstream="refs/heads/lineage-21.0" name="LineageOS/android_external_libpng" remote="github" groups="pdk" />
+  <project path="external/libpng" revision="b24514f96e26919d27e305ae7f239372d33e2ebc" upstream="refs/heads/lineage-21.0" name="LineageOS/android_external_libpng" remote="github" groups="pdk" />
   <project path="external/libprotobuf-mutator" name="platform/external/libprotobuf-mutator" groups="pdk" />
   <project path="external/libsrtp2" name="platform/external/libsrtp2" groups="pdk" />
   <project path="external/libtextclassifier" name="platform/external/libtextclassifier" groups="pdk" />
@@ -883,7 +883,7 @@
   <project path="external/toybox" name="platform/external/toybox" groups="pdk" />
   <project path="external/tpm2-tss" name="platform/external/tpm2-tss" groups="pdk" />
   <project path="external/trace-cmd" name="platform/external/trace-cmd" groups="pdk" />
-  <project path="external/tremolo" name="platform/external/tremolo" groups="pdk" />
+  <project path="external/tremolo" revision="7fb7f6e35311b16670535fd9c299fbfd8bb6d682" upstream="refs/heads/lineage-21.0" name="LineageOS/android_external_tremolo" remote="github" groups="pdk" />
   <project path="external/truth" name="platform/external/truth" groups="pdk" />
   <project path="external/turbine" name="platform/external/turbine" groups="pdk" />
   <project path="external/unicode" name="platform/external/unicode" groups="pdk" />
@@ -1139,7 +1139,7 @@
   <project path="packages/modules/ModuleMetadata" name="platform/packages/modules/ModuleMetadata" groups="pdk" />
   <project path="packages/modules/NetworkPermissionConfig" name="platform/packages/modules/NetworkPermissionConfig" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/modules/NetworkStack" name="platform/packages/modules/NetworkStack" groups="pdk-cw-fs,pdk-fs" />
-  <project path="packages/modules/NeuralNetworks" name="platform/packages/modules/NeuralNetworks" groups="pdk-cw-fs,pdk-fs" />
+  <project path="packages/modules/NeuralNetworks" revision="11c060ea72ddca722093d9f1528e12caf366aac2" upstream="refs/heads/lineage-21.0" name="LineageOS/android_packages_modules_NeuralNetworks" remote="github" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/modules/OnDevicePersonalization" name="platform/packages/modules/OnDevicePersonalization" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/modules/Permission" name="platform/packages/modules/Permission" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/modules/Profiling" name="platform/packages/modules/Profiling" groups="pdk" />
@@ -1171,11 +1171,11 @@
   <project path="packages/providers/UserDictionaryProvider" name="platform/packages/providers/UserDictionaryProvider" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/screensavers/Basic" name="platform/packages/screensavers/Basic" groups="pdk-fs" />
   <project path="packages/screensavers/PhotoTable" name="platform/packages/screensavers/PhotoTable" groups="pdk-fs" />
-  <project path="packages/services/BuiltInPrintService" revision="0f90ab226094a6169e4b60a405dfa4d2fae68c25" upstream="refs/heads/lineage-21.0" name="LineageOS/android_packages_services_BuiltInPrintService" remote="github" groups="pdk-cw-fs,pdk-fs" />
+  <project path="packages/services/BuiltInPrintService" revision="9fe019f22694e02efdbc93b920abb075cbeb91ca" upstream="refs/heads/lineage-21.0" name="LineageOS/android_packages_services_BuiltInPrintService" remote="github" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/services/AlternativeNetworkAccess" name="platform/packages/services/AlternativeNetworkAccess" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/services/Car" revision="45c0f0a7a76db7d9d933154204567b3931cc72e8" upstream="refs/heads/lineage-21.0" name="LineageOS/android_packages_services_Car" remote="github" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/services/DeviceAsWebcam" name="platform/packages/services/DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs" />
-  <project path="packages/services/Iwlan" name="platform/packages/services/Iwlan" groups="pdk-cw-fs,pdk-fs" />
+  <project path="packages/services/Iwlan" revision="89cb5a95fd8c36f2278dacdcdf83610d1401307c" upstream="refs/heads/lineage-21.0" name="LineageOS/android_packages_services_Iwlan" remote="github" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/services/Mtp" name="platform/packages/services/Mtp" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/services/Telecomm" name="platform/packages/services/Telecomm" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/services/Telephony" name="platform/packages/services/Telephony" groups="pdk-cw-fs,pdk-fs" />
@@ -1268,7 +1268,7 @@
   <project path="system/incremental_delivery" revision="6f0153c164c97d50da86499f79304cd4e89a3777" upstream="refs/heads/lineage-21.0" name="LineageOS/android_system_incremental_delivery" remote="github" groups="pdk" />
   <project path="system/iorap" name="platform/system/iorap" groups="pdk" />
   <project path="system/keymaster" name="platform/system/keymaster" groups="pdk" />
-  <project path="system/keymint" name="platform/system/keymint" groups="pdk" />
+  <project path="system/keymint" revision="bbe6c65afa1a04307047678350c83843ee3a4c5b" upstream="refs/heads/A14" name="system_keymint" remote="ethereal" groups="pdk" />
   <project path="system/libartpalette" name="platform/system/libartpalette" groups="pdk" />
   <project path="system/libbase" name="platform/system/libbase" groups="pdk" />
   <project path="system/libcppbor" name="platform/system/libcppbor" groups="pdk" />
