@@ -31,7 +31,7 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="build/release" revision="38c01ebd98fe634509e99c12850c5046b7b516e9" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
+  <project path="build/release" revision="fb9e7dd884a86f890c635476a51e1800fcef2ed9" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
 
   <project path="art" name="art" remote="ethereal" />
   <project path="bionic" name="bionic" remote="ethereal" />
@@ -53,7 +53,7 @@
   <project path="external/ant-wireless/ant_native" name="external_ant-wireless_ant_native" remote="ethereal" />
   <project path="external/ant-wireless/ant_service" name="external_ant-wireless_ant_service" remote="ethereal" />
   <project path="external/ant-wireless/hidl" name="external_ant-wireless_hidl" remote="ethereal" />
-  <project path="external/dng_sdk" name="external_dng_sdk" groups="ethereal" />
+  <project path="external/dng_sdk" revision="a30dffbb79fb836c65d8b4ff0e70e66dcef3d061" upstream="refs/heads/A14" name="external_dng_sdk" remote="ethereal" groups="ethereal" />
   <project path="external/dtc" name="external_dtc" remote="ethereal" />
   <project path="external/e2fsprogs" name="external_e2fsprogs" remote="ethereal" />
   <project path="external/exfatprogs" name="external_exfatprogs" remote="ethereal" />
@@ -75,11 +75,11 @@
   <project path="external/tigervnc" name="external_tigervnc" groups="pdk" remote="ethereal" />
 
   <!-- Framework -->
-  <project path="frameworks/av" name="frameworks_av" remote="ethereal" />
-  <project path="frameworks/base" revision="d74247fb06b20828bac70be8587d6ffaa09b6228" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
+  <project path="frameworks/av" revision="f6abde5df38e6ef7c50264814cc1acd3f0901fcd" upstream="refs/heads/A14" name="frameworks_av" remote="ethereal" />
+  <project path="frameworks/base" revision="66b46c71407d7c6d3cdeb39bfff79b4362385947" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
   <project path="frameworks/libs/modules-utils" name="frameworks_libs_modules-utils" remote="ethereal" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" remote="ethereal" />
-  <project path="frameworks/native" name="frameworks_native" remote="ethereal" />
+  <project path="frameworks/native" revision="0b2ac96ec1d1a21635be809d44cbecd7284b7084" upstream="refs/heads/A14" name="frameworks_native" remote="ethereal" />
   <project path="frameworks/opt/calendar" name="frameworks_opt_calendar" remote="ethereal" />
   <project path="frameworks/opt/colorpicker" name="frameworks_opt_colorpicker" remote="ethereal" />
   <project path="frameworks/opt/telephony" name="frameworks_opt_telephony" remote="ethereal" />
@@ -141,7 +141,7 @@
   <project path="packages/apps/CertInstaller" name="packages_apps_CertInstaller" remote="ethereal" />
   <project path="packages/apps/DeskClock" name="packages_apps_DeskClock" remote="ethereal" />
   <project path="packages/apps/Dialer" name="packages_apps_Dialer" remote="ethereal" />
-  <project path="packages/apps/DocumentsUI" name="packages_apps_DocumentsUI" remote="ethereal" />
+  <project path="packages/apps/DocumentsUI" revision="82aa27f2dddc97a5df64e142e604fa151ecc3abb" upstream="refs/heads/A14" name="packages_apps_DocumentsUI" remote="ethereal" />
   <project path="packages/apps/Etar" name="packages_apps_Etar" remote="ethereal" />
   <project path="packages/apps/LogViewer" name="packages_apps_LogViewer" remote="ethereal" />
   <project path="packages/apps/ExactCalculator" name="packages_apps_ExactCalculator" remote="ethereal" />
@@ -156,7 +156,7 @@
   <project path="packages/apps/Etherealhub" name="packages_apps_Etherealhub" remote="ethereal" />
   <project path="packages/apps/FMRadio" name="packages_apps_FMRadio" remote="ethereal" />
   <project path="packages/apps/ParallelSpace" name="packages_apps_ParallelSpace" remote="ethereal" />
-  <project path="packages/apps/Settings" name="packages_apps_Settings" remote="ethereal" />
+  <project path="packages/apps/Settings" revision="35d9f6e132c6455474e1a05634e2fc866ce35d7e" upstream="refs/heads/A14" name="packages_apps_Settings" remote="ethereal" />
   <project path="packages/apps/SettingsIntelligence" name="packages_apps_SettingsIntelligence" remote="ethereal" />
   <project path="packages/apps/SetupWizard" name="packages_apps_SetupWizard" remote="ethereal" />
   <project path="packages/apps/Stk" name="packages_apps_Stk" remote="ethereal" />
@@ -174,15 +174,15 @@
   <project path="packages/modules/IntentResolver" name="packages_modules_IntentResolver" remote="ethereal" />
   <project path="packages/apps/ManagedProvisioning" name="packages_apps_ManagedProvisioning" remote="ethereal" />
   <project path="packages/modules/NetworkStack" name="packages_modules_NetworkStack" remote="ethereal" />
-  <project path="packages/modules/Permission" name="packages_modules_Permission" remote="ethereal" />
+  <project path="packages/modules/Permission" revision="840f64bb2076258e77776cea55f18933830a0101" upstream="refs/heads/A14" name="packages_modules_Permission" remote="ethereal" />
   <project path="packages/modules/RemoteKeyProvisioning" name="packages_modules_RemoteKeyProvisioning" remote="ethereal" />  
   <project path="packages/modules/Uwb" name="packages_modules_Uwb" remote="ethereal" />
   <project path="packages/modules/Wifi" name="packages_modules_Wifi" remote="ethereal" />
   <project path="packages/modules/StatsD" name="packages_modules_StatsD" remote="ethereal" />
   <project path="packages/providers/ContactsProvider" name="packages_providers_ContactsProvider" remote="ethereal" />
   <project path="packages/providers/DownloadProvider" name="packages_providers_DownloadProvider" remote="ethereal" />
-  <project path="packages/providers/MediaProvider" name="packages_providers_MediaProvider" remote="ethereal" />
-  <project path="packages/providers/TelephonyProvider" name="packages_providers_TelephonyProvider" remote="ethereal" />
+  <project path="packages/providers/MediaProvider" revision="05743866cba4ee2bfb03726f381bf637ebba8d95" upstream="refs/heads/A14" name="packages_providers_MediaProvider" remote="ethereal" />
+  <project path="packages/providers/TelephonyProvider" revision="8f340646ec8a47e1f3a176f8b9054def426ca8f1" upstream="refs/heads/A14" name="packages_providers_TelephonyProvider" remote="ethereal" />
   <project path="packages/resources/devicesettings" name="packages_resources_devicesettings" remote="ethereal" />
   <project path="packages/services/Mms" name="packages_services_Mms" remote="ethereal" />
   <project path="packages/services/Telecomm" name="packages_services_Telecomm" remote="ethereal" />
