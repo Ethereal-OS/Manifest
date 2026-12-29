@@ -31,7 +31,7 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="build/release" name="build_release" remote="ethereal" />
+  <project path="build/release" revision="7af4fd24a5dd668f10d37780928e0342f250ae30" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
 
   <project path="art" name="art" remote="ethereal" />
   <project path="bionic" name="bionic" remote="ethereal" />
@@ -76,7 +76,7 @@
 
   <!-- Framework -->
   <project path="frameworks/av" name="frameworks_av" remote="ethereal" />
-  <project path="frameworks/base" name="frameworks_base" remote="ethereal" />
+  <project path="frameworks/base" revision="d74247fb06b20828bac70be8587d6ffaa09b6228" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
   <project path="frameworks/libs/modules-utils" name="frameworks_libs_modules-utils" remote="ethereal" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" remote="ethereal" />
   <project path="frameworks/native" name="frameworks_native" remote="ethereal" />
