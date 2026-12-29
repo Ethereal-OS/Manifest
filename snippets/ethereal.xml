@@ -31,7 +31,7 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="build/release" revision="bb0b593a4ed3bb83b56b142fe8aa9f244576a4c9" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
+  <project path="build/release" revision="b2a8f03eaf418261bf79d5e380a64fa854ee125c" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
 
   <project path="art" revision="427dd8707b39fdb51f432be384266081d15ed8c2" upstream="refs/heads/A14" name="art" remote="ethereal" />
   <project path="bionic" revision="0370b1f3877f8892c2e67876ba1e9bbdbb331951" upstream="refs/heads/A14" name="bionic" remote="ethereal" />
@@ -76,13 +76,13 @@
 
   <!-- Framework -->
   <project path="frameworks/av" revision="6459cb005dd3e7bd6bd9424af791518a6dfad793" upstream="refs/heads/A14" name="frameworks_av" remote="ethereal" />
-  <project path="frameworks/base" revision="d3a8d6757cf49c6495479b12c17ff442a6875b15" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
+  <project path="frameworks/base" revision="c800b3934fe96c98b103f47a92dd022b851f0ac0" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
   <project path="frameworks/libs/modules-utils" name="frameworks_libs_modules-utils" remote="ethereal" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" remote="ethereal" />
   <project path="frameworks/native" revision="0b2ac96ec1d1a21635be809d44cbecd7284b7084" upstream="refs/heads/A14" name="frameworks_native" remote="ethereal" />
   <project path="frameworks/opt/calendar" name="frameworks_opt_calendar" remote="ethereal" />
   <project path="frameworks/opt/colorpicker" name="frameworks_opt_colorpicker" remote="ethereal" />
-  <project path="frameworks/opt/telephony" revision="20a958673d665da44936c5cd4a6ea9032b97b7f9" upstream="refs/heads/A14" name="frameworks_opt_telephony" remote="ethereal" />
+  <project path="frameworks/opt/telephony" revision="c06e11408fb468441bcc52163eb3057b6e7682bb" upstream="refs/heads/A14" name="frameworks_opt_telephony" remote="ethereal" />
   <project path="frameworks/opt/timezonepicker" name="frameworks_opt_timezonepicker" remote="ethereal" />
 
   <!-- Hardware -->
