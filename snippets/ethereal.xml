@@ -31,7 +31,7 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="build/release" revision="e1e2cc31029a9fbd2318ba928d3e8aee62d54b99" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
+  <project path="build/release" revision="1d9d5624610716df510195aec3eca09e06c7bb0c" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
 
   <project path="art" revision="427dd8707b39fdb51f432be384266081d15ed8c2" upstream="refs/heads/A14" name="art" remote="ethereal" />
   <project path="bionic" revision="0370b1f3877f8892c2e67876ba1e9bbdbb331951" upstream="refs/heads/A14" name="bionic" remote="ethereal" />
@@ -75,11 +75,11 @@
   <project path="external/tigervnc" name="external_tigervnc" groups="pdk" remote="ethereal" />
 
   <!-- Framework -->
-  <project path="frameworks/av" revision="a2839b5631f0ed7b95cada676e6a3346fa238576" upstream="refs/heads/A14" name="frameworks_av" remote="ethereal" />
-  <project path="frameworks/base" revision="2f3482caac279bab46030366c66663211a02206a" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
+  <project path="frameworks/av" revision="688053837aea612b7c6afa456e1e9ddfed7e902f" upstream="refs/heads/A14" name="frameworks_av" remote="ethereal" />
+  <project path="frameworks/base" revision="1a12f2c3ef8bc48ef079262a5446ca3fcf4588af" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
   <project path="frameworks/libs/modules-utils" name="frameworks_libs_modules-utils" remote="ethereal" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" remote="ethereal" />
-  <project path="frameworks/native" revision="305619ce264a78d7fb42e3ae21c7030c148f30cd" upstream="refs/heads/A14" name="frameworks_native" remote="ethereal" />
+  <project path="frameworks/native" revision="d4e1c07a4929ccb3e2cc22deaeba67d82546f980" upstream="refs/heads/A14" name="frameworks_native" remote="ethereal" />
   <project path="frameworks/opt/calendar" name="frameworks_opt_calendar" remote="ethereal" />
   <project path="frameworks/opt/colorpicker" name="frameworks_opt_colorpicker" remote="ethereal" />
   <project path="frameworks/opt/telephony" revision="f00b132a6dab563cf0b007230fb5a72a3584a32e" upstream="refs/heads/A14" name="frameworks_opt_telephony" remote="ethereal" />

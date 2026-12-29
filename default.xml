@@ -1262,7 +1262,7 @@
   <project path="system/dmesgd" name="platform/system/dmesgd" groups="pdk" />
   <project path="system/extras" name="platform/system/extras" groups="pdk" />
   <project path="system/gatekeeper" name="platform/system/gatekeeper" groups="pdk" />
-  <project path="system/gsid" name="platform/system/gsid" groups="pdk" />
+  <project path="system/gsid" revision="e02e5501e46df146540f9c02c4e0c3cdbb705ba6" upstream="refs/heads/lineage-21.0" name="LineageOS/android_system_gsid" remote="github" groups="pdk" />
   <project path="system/hardware/interfaces" name="platform/system/hardware/interfaces" groups="pdk,sysui-studio" />
   <project path="system/hwservicemanager" name="platform/system/hwservicemanager" groups="pdk" />
   <project path="system/incremental_delivery" revision="6f0153c164c97d50da86499f79304cd4e89a3777" upstream="refs/heads/lineage-21.0" name="LineageOS/android_system_incremental_delivery" remote="github" groups="pdk" />
