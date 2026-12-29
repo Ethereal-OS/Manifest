@@ -31,7 +31,7 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="build/release" revision="fda77f20234a010a19cf1adf0dae64815423c631" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
+  <project path="build/release" revision="ba9e693f30e42d5f4a06669cdf3c37fc2f57cede" upstream="refs/heads/A14" name="build_release" remote="ethereal" />
 
   <project path="art" name="art" remote="ethereal" />
   <project path="bionic" name="bionic" remote="ethereal" />
