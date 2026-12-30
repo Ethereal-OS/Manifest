@@ -36,6 +36,12 @@ Then to sync up:
 ```bash
    repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags --optimized-fetch --prune
 ```
+Apply the TvSettings and ADB security fixes after syncing. This keeps the Android 14 base for both projects and avoids dependencies on LineagePreferenceLib and the ADB root service. The script skips patches that are already present.
+
+```bash
+bash .repo/manifests/patches/apply.sh
+```
+
 Finally to build:
 -----------------
 

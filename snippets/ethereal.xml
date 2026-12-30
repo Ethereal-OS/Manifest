@@ -56,7 +56,7 @@
   <project path="external/dng_sdk" revision="c269aaf7b71376a7c74b1da905e97ab978a886cf" upstream="refs/heads/A14" name="external_dng_sdk" remote="ethereal" groups="ethereal" />
   <project path="external/dtc" name="external_dtc" remote="ethereal" />
   <project path="external/e2fsprogs" name="external_e2fsprogs" remote="ethereal" />
-  <project path="external/exfatprogs" revision="22d1579916679392899b03cf93ca00809494960a" upstream="refs/heads/A14" name="external_exfatprogs" remote="ethereal" />
+  <project path="external/exfatprogs" revision="d4386c20f12a58e5cdc45fd015d188f715be2285" upstream="refs/heads/A14" name="external_exfatprogs" remote="ethereal" />
   <project path="external/FadingEdgeLayout" name="external_FadingEdgeLayout" remote="ethereal" />
   <project path="external/GmsCompatConfig" name="external_GmsCompatConfig" remote="ethereal" />
   <project path="external/gptfdisk" name="external_gptfdisk" remote="ethereal" />
@@ -76,7 +76,7 @@
 
   <!-- Framework -->
   <project path="frameworks/av" revision="688053837aea612b7c6afa456e1e9ddfed7e902f" upstream="refs/heads/A14" name="frameworks_av" remote="ethereal" />
-  <project path="frameworks/base" revision="1a12f2c3ef8bc48ef079262a5446ca3fcf4588af" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
+  <project path="frameworks/base" revision="05be2fd7a11c4ea8ae4121c92a8f2b0036e6f869" upstream="refs/heads/A14" name="frameworks_base" remote="ethereal" />
   <project path="frameworks/libs/modules-utils" name="frameworks_libs_modules-utils" remote="ethereal" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" remote="ethereal" />
   <project path="frameworks/native" revision="d4e1c07a4929ccb3e2cc22deaeba67d82546f980" upstream="refs/heads/A14" name="frameworks_native" remote="ethereal" />
